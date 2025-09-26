@@ -5,7 +5,7 @@ from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 import logging
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyBfXHGv_LCiLZSX9GMfjqulk10WTBV5DdA"
+os.environ["GOOGLE_API_KEY"] = "Enter Google API"
 
 genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
@@ -113,4 +113,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
